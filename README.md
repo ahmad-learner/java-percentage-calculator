@@ -16,3 +16,5 @@ A simple **Java console application** that calculates percentage based on total 
    ```bash
    javac Main.java
    java Main
+## Screenshot
+![App Screenshot](percentage_calculator_screenshot-new.png)
